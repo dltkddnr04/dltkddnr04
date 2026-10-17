@@ -14,15 +14,20 @@ Building practical software for real-world problems.
 
 **Bangmun**은 실제 운영 중인 방문 통계 시스템입니다.
 
-## Open Source & Labs
+## [Integrated Recorder](https://github.com/integrated-recorder)
 
-실험과 자동화를 위한 다양한 프로젝트를 개발합니다.
+**Integrated Recorder**는 라이브 스트림의 원본 미디어를 세그먼트 단위로 보존하고, 복구·무결성 검증·브라우저 VOD 재생을 지원하는 오픈소스 아카이빙 생태계입니다.
 
-### Streaming Auto Recorder Series
+Core runtime을 중심으로 source adapter, adapter SDK, storage provider protocol, plugin registry를 분리해 확장 가능한 구조로 개발하고 있습니다.
+
+### Earlier recorder projects
 
 - ~~[Twitch Auto Recorder](https://github.com/dltkddnr04/Twitch-Auto-Recorder)~~ — discontinued
 - ~~[AfreecaTV Auto Recorder](https://github.com/dltkddnr04/AfreecaTV-Auto-Recorder)~~ — discontinued
-- [Integrated Recorder](https://github.com/dltkddnr04/Integrated-Recorder)
+
+## Open Source & Labs
+
+실험과 자동화를 위한 다양한 프로젝트를 개발합니다.
 
 ### Other Projects
 
