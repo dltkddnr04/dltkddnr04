@@ -20,12 +20,14 @@ Building practical software for real-world problems — from cloud infrastructur
 
 Core runtime을 중심으로 source adapter, adapter SDK, storage provider protocol, plugin registry를 분리해 확장 가능한 구조로 개발하고 있습니다.
 
-- [SOOP Native Grid — Streamlink Plugin](https://github.com/dltkddnr04/soop-grid-streamlink) — SOOP Native Grid를 직접 수신하고 원본 미디어를 재인코딩 없이 출력하는 외부 Streamlink 플러그인. Integrated Recorder 생태계에서 독립한 프로젝트입니다.
-
 ### Earlier recorder projects
 
 - ~~[Twitch Auto Recorder](https://github.com/dltkddnr04/Twitch-Auto-Recorder)~~ — discontinued
 - ~~[AfreecaTV Auto Recorder](https://github.com/dltkddnr04/AfreecaTV-Auto-Recorder)~~ — discontinued
+
+## [SOOP Native Grid — Streamlink Plugin](https://github.com/dltkddnr04/soop-grid-streamlink)
+
+SOOP Native Grid 방송을 직접 수신하고 원본 미디어를 재인코딩 없이 MPEG-TS로 출력하는 외부 Streamlink 플러그인입니다.
 
 ## Automotive Systems
 
