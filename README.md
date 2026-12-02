@@ -2,7 +2,7 @@
 
 # 이상욱 · Sanguk Lee
 
-Building practical software for real-world problems.
+Building practical software for real-world problems — from cloud infrastructure and media systems to automotive integration.
 
 </div>
 
@@ -20,18 +20,33 @@ Building practical software for real-world problems.
 
 Core runtime을 중심으로 source adapter, adapter SDK, storage provider protocol, plugin registry를 분리해 확장 가능한 구조로 개발하고 있습니다.
 
+- [SOOP Native Grid — Streamlink Plugin](https://github.com/dltkddnr04/soop-grid-streamlink) — SOOP Native Grid를 직접 수신하고 원본 미디어를 재인코딩 없이 출력하는 외부 Streamlink 플러그인. Integrated Recorder 생태계에서 독립한 프로젝트입니다.
+
 ### Earlier recorder projects
 
 - ~~[Twitch Auto Recorder](https://github.com/dltkddnr04/Twitch-Auto-Recorder)~~ — discontinued
 - ~~[AfreecaTV Auto Recorder](https://github.com/dltkddnr04/AfreecaTV-Auto-Recorder)~~ — discontinued
 
+## Automotive Systems
+
+차량 인포테인먼트, 운전자 보조 시스템과 외부 디바이스 간의 연동을 연구하고 개발합니다.
+
+| Project | Description |
+| --- | --- |
+| [zoompilot](https://github.com/dltkddnr04/zoompilot) | sunnypilot 기반의 zoompilot 포크. 개인 차량 환경에 맞춘 실험 및 개발용 저장소. |
+| [5w-comma-mirror](https://github.com/dltkddnr04/5w-comma-mirror) | 현대차 5W 인포테인먼트에서 comma 디바이스 화면을 미러링하기 위한 Nemesis 패키지. 개발 예정. |
+| [bluelink-tethering](https://github.com/dltkddnr04/bluelink-tethering) | 현대차 인포테인먼트의 셀룰러 연결과 Wi-Fi를 활용한 네트워크 공유 연구. 개발 예정. |
+
+## Live Production & AV
+
+실제 공연 및 방송 환경에서 사용하는 장비의 제어와 운영을 위한 소프트웨어를 개발합니다.
+
+- [ProPresenter Remote](https://github.com/dltkddnr04/propresenter-remote) — ProPresenter의 원격 제어를 위한 웹 인터페이스.
+
 ## Open Source & Labs
 
 실험과 자동화를 위한 다양한 프로젝트를 개발합니다.
 
-### Other Projects
-
-- [ProPresenter Remote](https://github.com/dltkddnr04/propresenter-remote)
 - [TimeTree ICS Server](https://github.com/dltkddnr04/timetree_ics_server)
 - [Heartbeat Detector](https://github.com/dltkddnr04/Heartbeat_Detector)
 
@@ -46,7 +61,7 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 ## GitHub
 
 <p align="center">
-  <a href="https://github.com/alice-datalab">
+  <a href="https://github.com/dltkddnr04">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dltkddnr04&theme=github_dark" />
   </a>
 </p>
