@@ -25,10 +25,6 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 - ~~[Twitch Auto Recorder](https://github.com/dltkddnr04/Twitch-Auto-Recorder)~~ — discontinued
 - ~~[AfreecaTV Auto Recorder](https://github.com/dltkddnr04/AfreecaTV-Auto-Recorder)~~ — discontinued
 
-## [SOOP Native Grid — Streamlink Plugin](https://github.com/dltkddnr04/soop-grid-streamlink)
-
-SOOP Native Grid 방송을 직접 수신하고 원본 미디어를 재인코딩 없이 MPEG-TS로 출력하는 외부 Streamlink 플러그인입니다.
-
 ## Automotive Systems
 
 차량 인포테인먼트, 운전자 보조 시스템과 외부 디바이스 간의 연동을 연구하고 개발합니다.
@@ -45,8 +41,9 @@ SOOP Native Grid 방송을 직접 수신하고 원본 미디어를 재인코딩 
 
 ## Open Source & Labs
 
-실험과 자동화를 위한 다양한 프로젝트를 개발합니다.
+독립 오픈소스 도구와 실험 프로젝트를 개발합니다.
 
+- [SOOP Native Grid — Streamlink Plugin](https://github.com/dltkddnr04/soop-grid-streamlink) — SOOP Native Grid 방송을 직접 수신하고 원본 미디어를 재인코딩 없이 MPEG-TS로 출력하는 외부 Streamlink 플러그인.
 - [TimeTree ICS Server](https://github.com/dltkddnr04/timetree_ics_server)
 - [Heartbeat Detector](https://github.com/dltkddnr04/Heartbeat_Detector)
 
