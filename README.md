@@ -29,7 +29,6 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 
 차량 인포테인먼트, 운전자 보조 시스템과 외부 디바이스 간의 연동을 연구하고 개발합니다.
 
-- [zoompilot](https://github.com/dltkddnr04/zoompilot) — 개인 차량 환경에 맞춘 zoompilot 포크.
 - [5w-comma-mirror](https://github.com/dltkddnr04/5w-comma-mirror) — 현대차 5W 인포테인먼트와 comma 디바이스 간 화면 미러링을 위한 Nemesis 패키지.
 - [bluelink-tethering](https://github.com/dltkddnr04/bluelink-tethering) — 현대차 Bluelink 셀룰러 회선을 Wi-Fi로 공유하기 위한 Nemesis 패키지.
 
