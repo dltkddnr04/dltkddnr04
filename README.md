@@ -41,6 +41,7 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 실제 공연 및 방송 환경에서 사용하는 장비의 제어와 운영을 위한 소프트웨어를 개발합니다.
 
 - [ProPresenter Remote](https://github.com/dltkddnr04/propresenter-remote) — ProPresenter의 원격 제어를 위한 웹 인터페이스.
+- [PocketBridge](https://github.com/dltkddnr04/pocketbridge) — DJI Osmo Pocket 카메라를 macOS에서 저지연 무선 카메라로 활용하기 위한 네이티브 애플리케이션.
 
 ## Open Source & Labs
 
