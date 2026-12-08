@@ -29,9 +29,12 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 
 **narupilot**은 sunnypilot을 기반으로 순정 openpilot의 사용자 경험을 유지하면서 현대차에 특화된 주행 제어와 차량 연동 기능을 개발하는 것을 목표로 하는 오픈소스 생태계입니다.
 
-- [5w-comma-mirror](https://github.com/narupilot/5w-comma-mirror) — 현대차 Gen5W 인포테인먼트와 comma 디바이스 간 화면 미러링.
-- [bluelink-tethering](https://github.com/narupilot/bluelink-tethering) — 현대차 Bluelink 셀룰러 회선의 Wi-Fi 공유.
-- [comma-dash-cam](https://github.com/narupilot/comma-dash-cam) — comma 디바이스의 주행 녹화 데이터 활용.
+- [naru mirror](https://github.com/narupilot/mirror) — 현대차 Gen5W 인포테인먼트와 comma 디바이스 간 화면 미러링.
+- [naru studio](https://github.com/narupilot/studio) — comma 주행 데이터의 수집·관리·분석·시각화 및 영상 제작을 위한 macOS 워크스테이션.
+
+조직에서 별도로 관리하는 독립 차량 네트워크 도구:
+
+- [gen5w-tether](https://github.com/narupilot/gen5w-tether) — 현대차 Gen5W 순정 무선랜을 활용한 셀룰러 인터넷 공유 연구.
 
 ## Live Production & AV
 
