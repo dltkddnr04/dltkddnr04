@@ -25,12 +25,13 @@ Core runtime을 중심으로 source adapter, adapter SDK, storage provider proto
 - ~~[Twitch Auto Recorder](https://github.com/dltkddnr04/Twitch-Auto-Recorder)~~ — discontinued
 - ~~[AfreecaTV Auto Recorder](https://github.com/dltkddnr04/AfreecaTV-Auto-Recorder)~~ — discontinued
 
-## Automotive Systems
+## [narupilot](https://github.com/narupilot)
 
-차량 인포테인먼트, 운전자 보조 시스템과 외부 디바이스 간의 연동을 연구하고 개발합니다.
+**narupilot**은 sunnypilot을 기반으로 순정 openpilot의 사용자 경험을 유지하면서 현대차에 특화된 주행 제어와 차량 연동 기능을 개발하는 것을 목표로 하는 오픈소스 생태계입니다.
 
-- [5w-comma-mirror](https://github.com/dltkddnr04/5w-comma-mirror) — 현대차 5W 인포테인먼트와 comma 디바이스 간 화면 미러링을 위한 Nemesis 패키지.
-- [bluelink-tethering](https://github.com/dltkddnr04/bluelink-tethering) — 현대차 Bluelink 셀룰러 회선을 Wi-Fi로 공유하기 위한 Nemesis 패키지.
+- [5w-comma-mirror](https://github.com/narupilot/5w-comma-mirror) — 현대차 Gen5W 인포테인먼트와 comma 디바이스 간 화면 미러링.
+- [bluelink-tethering](https://github.com/narupilot/bluelink-tethering) — 현대차 Bluelink 셀룰러 회선의 Wi-Fi 공유.
+- [comma-dash-cam](https://github.com/narupilot/comma-dash-cam) — comma 디바이스의 주행 녹화 데이터 활용.
 
 ## Live Production & AV
 
